@@ -1,4 +1,3 @@
-{{Languages}}
 ==Symbian Documentation on this Site==
 
 <div style="float: left; width: 50%">
